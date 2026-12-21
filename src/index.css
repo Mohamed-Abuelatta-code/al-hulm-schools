@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Alexandria", "IBM Plex Sans Arabic", sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", "Alexandria", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F8F9F7;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EFF2F0;
+  --color-ink: #11222C;
+  --color-ink-secondary: #3E505B;
+  --color-ink-muted: #61727D;
+  --color-line: #DCE2DF;
+  --color-forest: #165B43;
+  --color-forest-hover: #104633;
+  --color-bosphorus: #0E1F2A;
+  --color-bosphorus-surface: #152B39;
+  --color-brass: #A6843E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #165B43;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

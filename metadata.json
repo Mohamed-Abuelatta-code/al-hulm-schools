@@ -1,0 +1,6 @@
+{
+  "name": "مبادرة الحلم للمدارس — Hayal Projesi",
+  "description": "الخطة الاستراتيجية والتنفيذية لمبادرة «الحُلْم» داخل المدارس العربية والتركية (8–12 سنة) لدعم تعليم وأحلام طلاب غزة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
